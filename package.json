@@ -1,0 +1,36 @@
+{
+  "name": "otp-mailer",
+  "version": "1.0.0",
+  "description": "Simple, dependency-light email OTP (one-time password) generator and verifier for Node.js, powered by Nodemailer.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node example/test.js"
+  },
+  "keywords": [
+    "otp",
+    "email",
+    "verification",
+    "nodemailer",
+    "2fa",
+    "auth",
+    "authentication",
+    "email-otp"
+  ],
+  "author": "Sachin Mishra",
+  "license": "ISC",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "nodemailer": "^9.0.3"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
